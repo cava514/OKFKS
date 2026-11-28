@@ -394,11 +394,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Temp\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\JwtExample.csproj",
+      "projectUniqueName": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\JwtExample.csproj",
       "projectName": "JwtExample",
-      "projectPath": "C:\\Temp\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\JwtExample.csproj",
+      "projectPath": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\JwtExample.csproj",
       "packagesPath": "C:\\NugetCache\\Packages",
-      "outputPath": "C:\\Temp\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\obj\\",
+      "outputPath": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

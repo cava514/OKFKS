@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Temp\\.ispp45\\JwtExample\\",
+  "WorkspaceRootPath": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\JwtExample\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{17D05E57-76FE-DEB1-C56F-DEEAB6102AA1}|JwtExample\\JwtExample.csproj|c:\\temp\\.ispp45\\jwtexample\\jwtexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{17D05E57-76FE-DEB1-C56F-DEEAB6102AA1}|JwtExample\\JwtExample.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\jwtexample\\jwtexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{17D05E57-76FE-DEB1-C56F-DEEAB6102AA1}|JwtExample\\JwtExample.csproj|solutionrelative:jwtexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{17D05E57-76FE-DEB1-C56F-DEEAB6102AA1}|JwtExample\\JwtExample.csproj|c:\\temp\\.ispp45\\jwtexample\\jwtexample\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{17D05E57-76FE-DEB1-C56F-DEEAB6102AA1}|JwtExample\\JwtExample.csproj|solutionrelative:jwtexample\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{17D05E57-76FE-DEB1-C56F-DEEAB6102AA1}|JwtExample\\JwtExample.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\jwtexample\\jwtexample\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{17D05E57-76FE-DEB1-C56F-DEEAB6102AA1}|JwtExample\\JwtExample.csproj|solutionrelative:jwtexample\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,27 +31,30 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Temp\\.ispp45\\JwtExample\\JwtExample\\appsettings.json",
-              "RelativeDocumentMoniker": "JwtExample\\appsettings.json",
-              "ToolTip": "C:\\Temp\\.ispp45\\JwtExample\\JwtExample\\appsettings.json",
-              "RelativeToolTip": "JwtExample\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "JwtExample\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\Properties\\launchSettings.json",
+              "RelativeToolTip": "JwtExample\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-03T10:49:36.608Z"
+              "WhenOpened": "2026-11-28T10:39:14.684Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Temp\\.ispp45\\JwtExample\\JwtExample\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\Program.cs",
               "RelativeDocumentMoniker": "JwtExample\\Program.cs",
-              "ToolTip": "C:\\Temp\\.ispp45\\JwtExample\\JwtExample\\Program.cs",
+              "ToolTip": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\JwtExample\\JwtExample\\Program.cs",
               "RelativeToolTip": "JwtExample\\Program.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAUwCUAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-03T10:45:20.338Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
