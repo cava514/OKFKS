@@ -1,0 +1,34 @@
+﻿<Window x:Class="LabWork14Client.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LabWork14Client"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel>
+            <Label Content="По AES-Алгоритму"/>
+            <Label Content="Сообщение"/>
+            <TextBox x:Name="MessageForAESTextBox"/>
+            <Label Content="Ключ"/>
+            <TextBox x:Name="KeyAESTextBox"/>
+            <Button x:Name="SendMessageForAESButton" Content="Отправить" Click="SendMessageForAESButton_Click"/>
+            <Separator Height="20"/>
+            <Label Content="По RSA-Алгоритму"/>
+            <Label Content="Сообщение"/>
+            <TextBox x:Name="MessageForRSATextBox"/>
+            <Label Content="Ключ"/>
+            <TextBox x:Name="KeyRSATextBox"/>
+            <Button x:Name="SendMessageForRSAButton" Content="Отправить" Click="SendMessageForRSAButton_Click"/>
+            <Separator Height="20"/>
+            <Label Content="По Мутному-Алгоритму"/>
+            <Button x:Name="TaskButton" Content="Действие" Click="TaskButton_Click"/>
+            <Label Content="Сообщение"/>
+            <TextBox x:Name="MessageTextBox"/>
+            <Label Content="Ключ"/>
+            <TextBox x:Name="KeytBox"/>
+            <Button x:Name="SendMessageButton" Content="Отправить" Click="SendMessageButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
