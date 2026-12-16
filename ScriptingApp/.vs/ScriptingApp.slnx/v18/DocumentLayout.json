@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Temp\\.ispp45\\OKFKS\\ScriptingApp\\",
+  "WorkspaceRootPath": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\ScriptingApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CDA93E12-78FA-0804-2A62-E9E9370B3BA0}|ScriptingApp\\ScriptingApp.csproj|c:\\temp\\.ispp45\\okfks\\scriptingapp\\scriptingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CDA93E12-78FA-0804-2A62-E9E9370B3BA0}|ScriptingApp\\ScriptingApp.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\scriptingapp\\scriptingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CDA93E12-78FA-0804-2A62-E9E9370B3BA0}|ScriptingApp\\ScriptingApp.csproj|solutionrelative:scriptingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,11 +28,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Temp\\.ispp45\\OKFKS\\ScriptingApp\\ScriptingApp\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\ScriptingApp\\ScriptingApp\\Program.cs",
               "RelativeDocumentMoniker": "ScriptingApp\\Program.cs",
-              "ToolTip": "C:\\Temp\\.ispp45\\OKFKS\\ScriptingApp\\ScriptingApp\\Program.cs",
+              "ToolTip": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\ScriptingApp\\ScriptingApp\\Program.cs",
               "RelativeToolTip": "ScriptingApp\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-31T07:33:37.798Z",
               "EditorCaption": "",

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ScriptingApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+163414b8d41e367d782ee62379a4206bbc43c4bb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6b775cbd9d741107be188fc536e03ed2fa6be5c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("ScriptingApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ScriptingApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
