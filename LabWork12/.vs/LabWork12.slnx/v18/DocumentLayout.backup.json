@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\LabWork12\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{98465531-4FF4-4841-B985-B4AD30D31C99}|LabWork12\\LabWork12.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\labwork12\\labwork12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{98465531-4FF4-4841-B985-B4AD30D31C99}|LabWork12\\LabWork12.csproj|solutionrelative:labwork12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{476DB75F-91C3-12D8-6CAE-9FF6302532DD}|LabWork12\\LabWork12.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\labwork12\\labwork12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476DB75F-91C3-12D8-6CAE-9FF6302532DD}|LabWork12\\LabWork12.csproj|solutionrelative:labwork12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "LabWork12\\Program.cs",
               "ToolTip": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\LabWork12\\LabWork12\\Program.cs",
               "RelativeToolTip": "LabWork12\\Program.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAIAwwGUAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAGUAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T10:12:03.614Z",
               "EditorCaption": "",

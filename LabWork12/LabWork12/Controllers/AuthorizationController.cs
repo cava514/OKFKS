@@ -3,24 +3,26 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace LabWork12.Controllers
 {
-    public class AuthorizationController : Controller
+    [ApiController]
+    [Route("[controller]")]
+    public class AuthorizationController : ControllerBase
     {
         // GET: AuthorizationController
         public ActionResult Index()
         {
-            return View();
+            return RedirectToAction(nameof(Index));
         }
 
         // GET: AuthorizationController/Details/5
         public ActionResult Details(int id)
         {
-            return View();
+            return RedirectToAction(nameof(Index));
         }
 
         // GET: AuthorizationController/Create
         public ActionResult Create()
         {
-            return View();
+            return RedirectToAction(nameof(Index));
         }
 
         // POST: AuthorizationController/Create
@@ -34,14 +36,14 @@ namespace LabWork12.Controllers
             }
             catch
             {
-                return View();
+                return RedirectToAction(nameof(Index));
             }
         }
 
         // GET: AuthorizationController/Edit/5
         public ActionResult Edit(int id)
         {
-            return View();
+            return RedirectToAction(nameof(Index));
         }
 
         // POST: AuthorizationController/Edit/5
@@ -55,14 +57,14 @@ namespace LabWork12.Controllers
             }
             catch
             {
-                return View();
+                return RedirectToAction(nameof(Index));
             }
         }
 
         // GET: AuthorizationController/Delete/5
         public ActionResult Delete(int id)
         {
-            return View();
+            return RedirectToAction(nameof(Index));
         }
 
         // POST: AuthorizationController/Delete/5
@@ -76,7 +78,7 @@ namespace LabWork12.Controllers
             }
             catch
             {
-                return View();
+                return RedirectToAction(nameof(Index));
             }
         }
     }

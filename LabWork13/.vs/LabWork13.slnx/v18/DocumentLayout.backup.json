@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\221\\students\\.ispp45\\OKFKS\\LabWork13\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BAE5DAE4-C7AC-8A62-C392-6B557B5188F5}|LabWork13\\LabWork13.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\labwork13\\labwork13\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{BAE5DAE4-C7AC-8A62-C392-6B557B5188F5}|LabWork13\\LabWork13.csproj|solutionrelative:labwork13\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{1B3CB6DE-279A-428F-A0E8-B6E202446664}|LabWork13\\LabWork13.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\labwork13\\labwork13\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B3CB6DE-279A-428F-A0E8-B6E202446664}|LabWork13\\LabWork13.csproj|solutionrelative:labwork13\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BAE5DAE4-C7AC-8A62-C392-6B557B5188F5}|LabWork13\\LabWork13.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\labwork13\\labwork13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BAE5DAE4-C7AC-8A62-C392-6B557B5188F5}|LabWork13\\LabWork13.csproj|solutionrelative:labwork13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1B3CB6DE-279A-428F-A0E8-B6E202446664}|LabWork13\\LabWork13.csproj|c:\\users\\221\\students\\.ispp45\\okfks\\labwork13\\labwork13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3CB6DE-279A-428F-A0E8-B6E202446664}|LabWork13\\LabWork13.csproj|solutionrelative:labwork13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -53,6 +53,7 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T08:11:27.344Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
